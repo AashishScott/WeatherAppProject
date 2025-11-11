@@ -8,7 +8,7 @@ A complete web-based weather application that fetches live weather data from the
 - 📊 **Comprehensive Data**: Display temperature, humidity, pressure, wind speed, and weather conditions
 - 🎨 **Beautiful UI**: Modern, responsive design with TailwindCSS
 - ⚡ **Real-Time Updates**: Auto-refresh every 5 minutes (optional)
-- 🌈 **Dynamic Backgrounds**: Background changes based on weather conditions
+   **Dynamic Backgrounds**: Background changes based on weather conditions
 - 🔄 **Error Handling**: Graceful error handling with user-friendly messages
 - 📱 **Responsive Design**: Works seamlessly on desktop, tablet, and mobile devices
 - 🎯 **Loading States**: Visual feedback during data fetching
